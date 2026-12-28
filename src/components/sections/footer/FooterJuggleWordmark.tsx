@@ -108,6 +108,10 @@ const FooterJuggleWordmark = ({ brand, logoSrc, links, copyright, tagline, items
   const [size, setSize] = useState<number | null>(null);
 
   useEffect(() => {
+    if (logoSrc) {
+      setSize(null);
+      return;
+    }
     const box = markBox.current;
     if (!box) return;
     const fit = () => {
@@ -123,7 +127,7 @@ const FooterJuggleWordmark = ({ brand, logoSrc, links, copyright, tagline, items
     const observer = new ResizeObserver(fit);
     observer.observe(box);
     return () => observer.disconnect();
-  }, [brand]);
+  }, [brand, logoSrc]);
 
   return (
     <footer aria-label={ariaLabel || `${brand} footer`} ref={ref} className={cn("relative isolate overflow-hidden pt-[var(--section-space)] text-foreground", className)}>
@@ -154,9 +158,22 @@ const FooterJuggleWordmark = ({ brand, logoSrc, links, copyright, tagline, items
         ))}
       </div>
 
-      <div ref={markBox} className="relative z-10 mx-auto mt-[8vw] w-[var(--container)] -mb-[0.26em]" style={size ? { fontSize: `${size}px` } : undefined}>
+      <div
+        ref={markBox}
+        className={cn(
+          "relative z-10 mx-auto w-[var(--container)]",
+          logoSrc ? "mt-[clamp(3rem,6vw,5rem)] pb-[clamp(2rem,4vw,3.5rem)]" : "mt-[8vw] -mb-[0.26em]"
+        )}
+        style={!logoSrc && size ? { fontSize: `${size}px` } : undefined}
+      >
         {logoSrc ? (
-          <img src={logoSrc} alt={brand} loading="lazy" decoding="async" className="block h-auto w-full max-h-[clamp(4rem,14vw,12rem)] object-contain object-center" />
+          <img
+            src={logoSrc}
+            alt={brand}
+            loading="lazy"
+            decoding="async"
+            className="mx-auto block h-auto w-full max-w-[min(100%,46rem)] max-h-[clamp(7rem,22vw,20rem)] object-contain object-center"
+          />
         ) : (
           <PopWords
             text={brand}
