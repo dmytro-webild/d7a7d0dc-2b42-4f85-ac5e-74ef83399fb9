@@ -49,34 +49,44 @@ const TiltedPhoto = ({ index, reduce, className, children }: { index: number; re
 const AboutTiltedPhotoStory = ({ label, title, description, facts = [], items, sticker, ariaLabel, className }: AboutTiltedPhotoStoryProps) => {
   const reduce = useReducedMotion();
   const photos = items.slice(0, FRAMES.length);
+  const hasMedia = photos.length > 0 || Boolean(sticker);
 
   return (
     <section aria-label={ariaLabel || title} className={cn("relative isolate overflow-x-clip py-[var(--section-space)] text-foreground", className)}>
-      <div className="relative mx-auto grid w-[var(--container)] items-center gap-[calc(var(--gap)*5)] lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-[calc(var(--gap)*4)] xl:gap-[calc(var(--gap)*7)]">
-        <div className={cn("relative mx-auto w-[86%] max-w-[30rem] lg:w-full lg:max-w-none", photos.length > 1 && "mb-[8%]")}>
-          {photos.map((item, index) => {
-            const frame = FRAMES[index];
-            return (
-              <TiltedPhoto key={index} index={index} reduce={reduce} className={cn(frame.place, photos.length === 1 && "w-full")}>
-                <NudgeOnLeave rotate={frame.tilt} className="aspect-[4/5] w-full overflow-hidden rounded-[var(--radius-image)] shadow-[0_0_0_clamp(4px,0.45vw,7px)_var(--title-stroke-color,var(--card))]">
-                  <Media src={item.imageSrc} alt={item.imageAlt || ""} aria-hidden={!item.imageAlt} draggable={false} loading="lazy" decoding="async" className="size-full object-cover" />
-                </NudgeOnLeave>
-              </TiltedPhoto>
-            );
-          })}
-          {sticker && (
-            <PeelSticker
-              imageSrc={sticker.imageSrc}
-              imageAlt={sticker.imageAlt}
-              cutout={sticker.cutout}
-              rotate={-9}
-              delay={0.35}
-              className="absolute -top-[6%] -left-[4%] z-30 aspect-square w-[30%]"
-            />
-          )}
-        </div>
+      <div
+        className={cn(
+          "relative mx-auto w-[var(--container)]",
+          hasMedia
+            ? "grid items-center gap-[calc(var(--gap)*5)] lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-[calc(var(--gap)*4)] xl:gap-[calc(var(--gap)*7)]"
+            : "flex flex-col items-center text-center"
+        )}
+      >
+        {hasMedia && (
+          <div className={cn("relative mx-auto w-[86%] max-w-[30rem] lg:w-full lg:max-w-none", photos.length > 1 && "mb-[8%]")}>
+            {photos.map((item, index) => {
+              const frame = FRAMES[index];
+              return (
+                <TiltedPhoto key={index} index={index} reduce={reduce} className={cn(frame.place, photos.length === 1 && "w-full")}>
+                  <NudgeOnLeave rotate={frame.tilt} className="aspect-[4/5] w-full overflow-hidden rounded-[var(--radius-image)] shadow-[0_0_0_clamp(4px,0.45vw,7px)_var(--title-stroke-color,var(--card))]">
+                    <Media src={item.imageSrc} alt={item.imageAlt || ""} aria-hidden={!item.imageAlt} draggable={false} loading="lazy" decoding="async" className="size-full object-cover" />
+                  </NudgeOnLeave>
+                </TiltedPhoto>
+              );
+            })}
+            {sticker && (
+              <PeelSticker
+                imageSrc={sticker.imageSrc}
+                imageAlt={sticker.imageAlt}
+                cutout={sticker.cutout}
+                rotate={-9}
+                delay={0.35}
+                className="absolute -top-[6%] -left-[4%] z-30 aspect-square w-[30%]"
+              />
+            )}
+          </div>
+        )}
 
-        <div className="relative z-20 flex min-w-0 flex-col items-start">
+        <div className={cn("relative z-20 flex min-w-0 flex-col", hasMedia ? "items-start" : "w-full items-center text-center")}>
           {label && (
             <PopWords
               text={label}
@@ -88,7 +98,10 @@ const AboutTiltedPhotoStory = ({ label, title, description, facts = [], items, s
             text={title}
             tag="h2"
             size="var(--about-size)"
-            className="w-full text-balance [--about-size:var(--text-h1)] lg:[--about-size:min(var(--text-h1),9vw)] font-[family-name:var(--font-heading)] font-[var(--heading-weight)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] uppercase text-accent [-webkit-text-stroke:var(--title-stroke,0em)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill] [overflow-wrap:break-word]"
+            className={cn(
+              "w-full text-balance [--about-size:var(--text-h1)] lg:[--about-size:min(var(--text-h1),9vw)] font-[family-name:var(--font-heading)] font-[var(--heading-weight)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] uppercase text-accent [-webkit-text-stroke:var(--title-stroke,0em)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill] [overflow-wrap:break-word]",
+              !hasMedia && "lg:max-w-[60vw] text-center"
+            )}
           />
           <MaskedLineReveal
             text={description}
@@ -99,10 +112,10 @@ const AboutTiltedPhotoStory = ({ label, title, description, facts = [], items, s
             from="100%"
             ease={[0.23, 1, 0.32, 1]}
             margin="0px 0px -15% 0px"
-            className="mt-[calc(var(--gap)*2.5)] w-full max-w-[34rem] text-[length:var(--text-body-lg)] leading-[1.35]"
+            className={cn("mt-[calc(var(--gap)*2.5)] w-full text-[length:var(--text-body-lg)] leading-[1.35]", hasMedia ? "max-w-[34rem]" : "max-w-[38rem] text-center")}
           />
           {facts.length > 0 && (
-            <ul className="mt-[calc(var(--gap)*3)] flex flex-wrap gap-[var(--gap)]">
+            <ul className={cn("mt-[calc(var(--gap)*3)] flex flex-wrap gap-[var(--gap)]", !hasMedia && "justify-center")}>
               {facts.map((fact, i) => (
                 <motion.li
                   key={i}

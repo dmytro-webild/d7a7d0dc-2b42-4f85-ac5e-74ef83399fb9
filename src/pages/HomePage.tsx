@@ -52,21 +52,7 @@ export default function HomePage() {
             "100+ Events",
             "99% Satisfaction"
           ]}
-          items={[
-            {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874957-561tvncr.png?_wi=3",
-              imageAlt: "U Wanna Empanada food truck lit up and open for service at dusk"
-            },
-            {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874956-cg2yh2fu.png?_wi=3",
-              imageAlt: "Customer picking up hot empanadas from the food truck window"
-            }
-          ]}
-          sticker={{
-            imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874958-ibzeijhs.png?_wi=3",
-            imageAlt: "Front grille of the U Wanna Empanada food truck",
-            cutout: false
-          }}
+          items={[]}
         />
       </div>
 
