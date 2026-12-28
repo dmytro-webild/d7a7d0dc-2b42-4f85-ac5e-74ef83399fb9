@@ -8,7 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarPillMenu
           brand="U WANNA EMPANADA"
-          logoSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798484867778-gpbpfqm8.webp"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485176681-yy806j8t.webp"
           navItems={[
             {
               name: "Empanadas",
@@ -40,7 +40,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" id="contact" data-section="footer">
         <FooterJuggleWordmark
           brand="U WANNA EMPANADA"
-          logoSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798484867778-gpbpfqm8.webp"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485176681-yy806j8t.webp"
           links={[
             {
               text: "Menu",
