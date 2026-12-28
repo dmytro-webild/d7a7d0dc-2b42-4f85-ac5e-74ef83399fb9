@@ -93,9 +93,22 @@ const NavbarPillMenu = ({ brand, logoSrc, brandHref = "#", navItems, cta, menuLa
         <div className="mx-auto flex w-[var(--container)] items-center justify-between gap-[var(--gap)]">
           <a
             href={brandHref}
-            className="min-w-0 whitespace-nowrap px-[0.1em] py-[0.05em] font-[family-name:var(--font-display,var(--font-heading))] text-[length:clamp(2.25rem,4vw,3.75rem)] leading-[1] uppercase text-primary transition-transform duration-300 hover:scale-105 [-webkit-text-stroke:calc(var(--title-stroke,0em)*2.4)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill]"
+            className={cn(
+              "min-w-0 shrink-0 whitespace-nowrap transition-transform duration-300 hover:scale-105",
+              !logoSrc && "px-[0.1em] py-[0.05em] font-[family-name:var(--font-display,var(--font-heading))] text-[length:clamp(2.25rem,4vw,3.75rem)] leading-[1] uppercase text-primary [-webkit-text-stroke:calc(var(--title-stroke,0em)*2.4)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill]"
+            )}
           >
-            {logoSrc ? <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[clamp(2.25rem,4vw,3.75rem)] w-auto max-w-[40vw] object-contain" /> : brand}
+            {logoSrc ? (
+              <img
+                src={logoSrc}
+                alt={brand}
+                loading="eager"
+                decoding="async"
+                className="block h-[clamp(2.75rem,5.2vw,4.75rem)] w-auto max-w-[46vw] object-contain"
+              />
+            ) : (
+              brand
+            )}
           </a>
 
           <div className="relative flex shrink-0 items-center gap-[clamp(0.4rem,0.6vw,0.75rem)]">
