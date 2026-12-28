@@ -63,19 +63,19 @@ export default function Layout() {
           tagline="Authentic, hot, and ready empanadas based in Greenville, serving the entire Upstate."
           items={[
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874954-vq8q4y7c.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874954-vq8q4y7c.png?_wi=1",
               imageAlt: "U Wanna Empanada black and red food truck parked at sunset"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874956-cg2yh2fu.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874956-cg2yh2fu.png?_wi=1",
               imageAlt: "Customer ordering hot empanadas at the food truck window"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874957-561tvncr.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874957-561tvncr.png?_wi=1",
               imageAlt: "U Wanna Empanada food truck lit up with serving window open at dusk"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874958-ibzeijhs.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874958-ibzeijhs.png?_wi=1",
               imageAlt: "Close-up of the U Wanna Empanada food truck front grille"
             }
           ]}
