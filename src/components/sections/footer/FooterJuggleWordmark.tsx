@@ -93,7 +93,7 @@ const RollLink = ({ text, href }: { text: string; href: string }) => (
   <a href={href} className="group block whitespace-nowrap font-[family-name:var(--font-heading)] text-[length:max(1.5rem,calc(var(--text-h3)*0.75))] leading-[1.05] uppercase">
     <div className="relative overflow-hidden">
       <div className="transition-transform duration-300 group-hover:-translate-y-full">{text}</div>
-      <div aria-hidden="true" className="absolute inset-x-0 top-full text-primary transition-transform duration-300 group-hover:-translate-y-full">
+      <div aria-hidden="true" className="absolute inset-x-0 top-full text-accent transition-transform duration-300 group-hover:-translate-y-full">
         {text}
       </div>
     </div>
@@ -183,7 +183,7 @@ const FooterJuggleWordmark = ({ brand, logoSrc, links, copyright, tagline, items
             duration={0.75}
             margin="0px"
             className={cn(
-              "mx-auto w-max whitespace-nowrap text-center font-[family-name:var(--font-display,var(--font-heading))] leading-[0.8] uppercase text-primary [-webkit-text-stroke:calc(var(--title-stroke,0em)*1)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill]",
+              "mx-auto w-max whitespace-nowrap text-center font-[family-name:var(--font-display,var(--font-heading))] leading-[0.8] uppercase text-accent [-webkit-text-stroke:calc(var(--title-stroke,0em)*1)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill]",
               size ? "text-[length:1em]" : "text-[length:var(--text-display)]"
             )}
           />
