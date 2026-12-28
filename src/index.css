@@ -16,7 +16,7 @@
   --secondary-cta-text: #7a2300;
   --background-accent: #ff4d00;
 
-  --background: #fff2d4;
+  --background: #e5e5e5;
   --foreground: #cc3b00;
   --card: #ffffff;
   --card-foreground: var(--foreground);
@@ -26,7 +26,7 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #f4dfad;
+  --muted: #d4d4d4;
   --muted-foreground: #cc3b00;
   --accent: var(--background-accent);
   --accent-foreground: #ffffff;
@@ -34,7 +34,7 @@
   --deep-foreground: #fff0e8;
   --destructive: #b3120f;
   --destructive-foreground: #ffffff;
-  --border: #dcc89c;
+  --border: #bfbfbf;
   --input: #ffffff;
   --ring: var(--primary-cta);
 
