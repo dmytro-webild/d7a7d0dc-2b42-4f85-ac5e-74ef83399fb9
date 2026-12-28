@@ -61,7 +61,7 @@ export default function Layout() {
           tagline="Authentic, hot, and ready empanadas serving Upstate South Carolina."
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/female-customer-reaching-food-from-vendor_329181-20738.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/female-customer-reaching-food-from-vendor_329181-20738.jpg?_wi=2",
               imageAlt: "Customer ordering hot empanadas at the food truck"
             },
             {
@@ -69,11 +69,11 @@ export default function Layout() {
               imageAlt: "Guests enjoying hot empanadas at an outdoor festival"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/friends-cooking-together-barbecue_23-2149071399.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/friends-cooking-together-barbecue_23-2149071399.jpg?_wi=2",
               imageAlt: "Kitchen team preparing fresh artisan empanadas"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-courier-yellow-uniform-cape-holding-little-delivery-food-package-light-pink-background_140725-40432.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-courier-yellow-uniform-cape-holding-little-delivery-food-package-light-pink-background_140725-40432.jpg?_wi=2",
               imageAlt: "Empanadas packaged and ready for event catering"
             }
           ]}
