@@ -30,16 +30,16 @@ export default function HomePage() {
               imageAlt: ""
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/female-customer-reaching-food-from-vendor_329181-20738.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/female-customer-reaching-food-from-vendor_329181-20738.jpg?_wi=1",
               imageAlt: "woman receiving food from truck window"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/friends-cooking-together-barbecue_23-2149071399.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/friends-cooking-together-barbecue_23-2149071399.jpg?_wi=1",
               imageAlt: "two men preparing food together"
             }
           ]}
           sticker={{
-            imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-courier-yellow-uniform-cape-holding-little-delivery-food-package-light-pink-background_140725-40432.jpg",
+            imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-courier-yellow-uniform-cape-holding-little-delivery-food-package-light-pink-background_140725-40432.jpg?_wi=1",
             imageAlt: "man holding a food package"
           }}
         />
