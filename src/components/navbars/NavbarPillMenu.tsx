@@ -95,7 +95,7 @@ const NavbarPillMenu = ({ brand, logoSrc, brandHref = "#", navItems, cta, menuLa
             href={brandHref}
             className={cn(
               "min-w-0 shrink-0 whitespace-nowrap transition-transform duration-300 hover:scale-105",
-              !logoSrc && "px-[0.1em] py-[0.05em] font-[family-name:var(--font-display,var(--font-heading))] text-[length:clamp(2.25rem,4vw,3.75rem)] leading-[1] uppercase text-primary [-webkit-text-stroke:calc(var(--title-stroke,0em)*2.4)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill]"
+              !logoSrc && "px-[0.1em] py-[0.05em] font-[family-name:var(--font-display,var(--font-heading))] text-[length:clamp(2.25rem,4vw,3.75rem)] leading-[1] uppercase text-accent [-webkit-text-stroke:calc(var(--title-stroke,0em)*2.4)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill]"
             )}
           >
             {logoSrc ? (

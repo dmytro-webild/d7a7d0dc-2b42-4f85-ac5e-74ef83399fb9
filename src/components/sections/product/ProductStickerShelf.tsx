@@ -121,7 +121,7 @@ const ProductStickerShelf = ({ label, title, description, items, buyText = "Buy 
             text={title}
             tag="h2"
             size="var(--text-h1)"
-            className="w-full text-balance font-[family-name:var(--font-heading)] font-[var(--heading-weight)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] uppercase text-[color:var(--title-stroke-color,var(--card))] [-webkit-text-stroke:var(--title-stroke,0.067em)_color-mix(in_srgb,var(--accent)_30%,transparent)] [paint-order:stroke_fill] [overflow-wrap:break-word]"
+            className="w-full text-balance font-[family-name:var(--font-heading)] font-[var(--heading-weight)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] uppercase text-accent [-webkit-text-stroke:calc(var(--title-stroke,0.067em)*1.8)_var(--title-stroke-color,var(--card))] [paint-order:stroke_fill] [overflow-wrap:break-word]"
           />
           {description && (
             <MaskedLineReveal

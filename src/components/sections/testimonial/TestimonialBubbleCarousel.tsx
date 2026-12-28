@@ -59,7 +59,7 @@ const TestimonialBubbleCarousel = ({ label, title, items, ariaLabel, className }
             text={title}
             tag="h2"
             size="var(--text-h1)"
-            className="w-full text-balance font-[family-name:var(--font-heading)] font-[var(--heading-weight)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] uppercase text-primary [-webkit-text-stroke:var(--title-stroke,0em)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill] [overflow-wrap:break-word]"
+            className="w-full text-balance font-[family-name:var(--font-heading)] font-[var(--heading-weight)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] uppercase text-accent [-webkit-text-stroke:var(--title-stroke,0em)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill] [overflow-wrap:break-word]"
           />
         </div>
         <div className={cn("flex shrink-0 items-center gap-[0.6rem]", !canPrev && !canNext && "md:hidden")}>
@@ -98,7 +98,7 @@ const TestimonialBubbleCarousel = ({ label, title, items, ariaLabel, className }
                   className="flex h-full flex-col"
                 >
                   <div className="kit-card relative flex grow flex-col p-[clamp(1.25rem,2.4vw,2.25rem)]">
-                    <p aria-hidden="true" className="h-[0.5em] font-[family-name:var(--font-display,var(--font-heading))] text-[length:var(--text-h2)] leading-[0.8] text-primary">
+                    <p aria-hidden="true" className="h-[0.5em] font-[family-name:var(--font-display,var(--font-heading))] text-[length:var(--text-h2)] leading-[0.8] text-accent">
                       &ldquo;
                     </p>
                     <p className="mt-[0.4em] text-[length:var(--text-body-lg)] leading-[1.2] [overflow-wrap:break-word]">{item.quote}</p>

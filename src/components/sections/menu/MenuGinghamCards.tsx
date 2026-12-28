@@ -83,7 +83,7 @@ const MenuCard = ({ item, index }: { item: MenuItem; index: number }) => {
           )}
         </div>
         <div className="mt-[4cqw] flex items-start justify-between gap-[4cqw]">
-          <h3 className="min-w-0 font-[family-name:var(--font-heading)] text-[length:min(calc(var(--text-h3)*1.15),8.5cqw)] font-[var(--heading-weight)] leading-[0.95] tracking-[var(--heading-tracking)] uppercase text-primary [overflow-wrap:anywhere]">
+          <h3 className="min-w-0 font-[family-name:var(--font-heading)] text-[length:min(calc(var(--text-h3)*1.15),8.5cqw)] font-[var(--heading-weight)] leading-[0.95] tracking-[var(--heading-tracking)] uppercase text-accent [overflow-wrap:anywhere]">
             {item.name}
           </h3>
           {item.price && (
@@ -114,7 +114,7 @@ const MenuRow = ({ item, index }: { item: MenuItem; index: number }) => {
     >
       <div className="flex items-start justify-between gap-[calc(var(--gap)*2)]">
         <div className="flex min-w-0 flex-wrap items-center gap-x-[0.6em] gap-y-[0.3em]">
-          <h3 className="min-w-0 font-[family-name:var(--font-heading)] text-[length:calc(var(--text-h3)*1.05)] font-[var(--heading-weight)] leading-[0.95] tracking-[var(--heading-tracking)] uppercase text-primary [overflow-wrap:anywhere]">
+          <h3 className="min-w-0 font-[family-name:var(--font-heading)] text-[length:calc(var(--text-h3)*1.05)] font-[var(--heading-weight)] leading-[0.95] tracking-[var(--heading-tracking)] uppercase text-accent [overflow-wrap:anywhere]">
             {item.name}
           </h3>
           {item.tag && (
@@ -157,7 +157,7 @@ const MenuGinghamCards = ({ label, title, categories, itemsLabel = "items", aria
               text={title}
               tag="h2"
               size="var(--text-h1)"
-              className="w-full text-balance font-[family-name:var(--font-heading)] font-[var(--heading-weight)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] uppercase text-primary [-webkit-text-stroke:var(--title-stroke,0em)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill] [overflow-wrap:break-word]"
+              className="w-full text-balance font-[family-name:var(--font-heading)] font-[var(--heading-weight)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] uppercase text-accent [-webkit-text-stroke:var(--title-stroke,0em)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill] [overflow-wrap:break-word]"
             />
           </div>
           <p aria-hidden="true" className="whitespace-nowrap text-[length:var(--text-body-lg)] uppercase">
@@ -172,7 +172,7 @@ const MenuGinghamCards = ({ label, title, categories, itemsLabel = "items", aria
               <div key={c}>
                 {category.title && (
                   <div className="mb-[calc(var(--gap)*2)] flex flex-wrap items-baseline gap-x-[0.6em]">
-                    <h3 className="text-balance font-[family-name:var(--font-heading)] text-[length:var(--text-h2)] font-[var(--heading-weight)] leading-[0.9] tracking-[var(--heading-tracking)] uppercase text-primary [-webkit-text-stroke:calc(var(--title-stroke,0em)*0.8)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill] [overflow-wrap:break-word]">
+                    <h3 className="text-balance font-[family-name:var(--font-heading)] text-[length:var(--text-h2)] font-[var(--heading-weight)] leading-[0.9] tracking-[var(--heading-tracking)] uppercase text-accent [-webkit-text-stroke:calc(var(--title-stroke,0em)*0.8)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill] [overflow-wrap:break-word]">
                       {category.title}
                     </h3>
                     <p aria-hidden="true" className="whitespace-nowrap text-[length:var(--text-body)] uppercase text-muted-foreground">

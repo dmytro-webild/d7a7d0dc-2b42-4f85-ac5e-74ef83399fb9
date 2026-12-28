@@ -46,7 +46,7 @@ const HeroPopTrio = ({ label, title, description, cta, items, sticker, introDela
             tag="p"
             immediate
             delay={introDelay}
-            className="relative z-10 mb-[0.5em] w-fit max-w-full -rotate-[5deg] font-[family-name:var(--font-display,var(--font-heading))] text-[length:var(--text-h3)] leading-[0.9] uppercase text-primary [-webkit-text-stroke:calc(var(--title-stroke,0em)*3)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill]"
+            className="relative z-10 mb-[0.5em] w-fit max-w-full -rotate-[5deg] font-[family-name:var(--font-display,var(--font-heading))] text-[length:var(--text-h3)] leading-[0.9] uppercase text-accent [-webkit-text-stroke:calc(var(--title-stroke,0em)*3)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill]"
           />
         )}
         <PopWords
@@ -55,7 +55,7 @@ const HeroPopTrio = ({ label, title, description, cta, items, sticker, introDela
           immediate
           delay={introDelay + 0.15}
           size="var(--hero-size)"
-          className="w-full max-w-full text-balance lg:max-w-[60vw] [--hero-size:min(var(--text-display),15vw)] lg:[--hero-size:min(var(--text-display),10.5vw)] font-[family-name:var(--font-heading)] font-[var(--heading-weight)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] uppercase text-primary [-webkit-text-stroke:var(--title-stroke,0em)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill] [overflow-wrap:break-word]"
+          className="w-full max-w-full text-balance lg:max-w-[60vw] [--hero-size:min(var(--text-display),15vw)] lg:[--hero-size:min(var(--text-display),10.5vw)] font-[family-name:var(--font-heading)] font-[var(--heading-weight)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] uppercase text-accent [-webkit-text-stroke:var(--title-stroke,0em)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill] [overflow-wrap:break-word]"
         />
         {description && (
           <MaskedLineReveal

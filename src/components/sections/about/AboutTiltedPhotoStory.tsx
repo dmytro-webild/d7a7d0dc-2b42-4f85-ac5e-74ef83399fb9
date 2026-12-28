@@ -88,7 +88,7 @@ const AboutTiltedPhotoStory = ({ label, title, description, facts = [], items, s
             text={title}
             tag="h2"
             size="var(--about-size)"
-            className="w-full text-balance [--about-size:var(--text-h1)] lg:[--about-size:min(var(--text-h1),9vw)] font-[family-name:var(--font-heading)] font-[var(--heading-weight)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] uppercase text-primary [-webkit-text-stroke:var(--title-stroke,0em)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill] [overflow-wrap:break-word]"
+            className="w-full text-balance [--about-size:var(--text-h1)] lg:[--about-size:min(var(--text-h1),9vw)] font-[family-name:var(--font-heading)] font-[var(--heading-weight)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] uppercase text-accent [-webkit-text-stroke:var(--title-stroke,0em)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill] [overflow-wrap:break-word]"
           />
           <MaskedLineReveal
             text={description}
