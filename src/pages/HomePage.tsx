@@ -124,10 +124,6 @@ export default function HomePage() {
               answer: "Absolutely! Reach out via the booking form and we'll check our calendar."
             },
             {
-              question: "Do you offer vegan options?",
-              answer: "Yes, we have a selection of vegetable empanadas perfect for all dietary preferences."
-            },
-            {
               question: "How much notice do I need to give?",
               answer: "We recommend booking at least 2 weeks in advance to secure your preferred date."
             }
