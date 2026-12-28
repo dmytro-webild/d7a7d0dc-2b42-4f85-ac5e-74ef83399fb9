@@ -1,7 +1,5 @@
 import HeroPopTrio from "@/components/sections/hero/HeroPopTrio";
 import AboutTiltedPhotoStory from "@/components/sections/about/AboutTiltedPhotoStory";
-import ProductStickerShelf from "@/components/sections/product/ProductStickerShelf";
-import MenuGinghamCards from "@/components/sections/menu/MenuGinghamCards";
 import TestimonialBubbleCarousel from "@/components/sections/testimonial/TestimonialBubbleCarousel";
 import FaqPopRows from "@/components/sections/faq/FaqPopRows";
 import ContactBandForm from "@/components/sections/contact/ContactBandForm";
@@ -18,7 +16,7 @@ export default function HomePage() {
         <HeroPopTrio
           label="U WANNA EMPANADA"
           title="Hot Fresh Empanadas"
-          description="Authentic, hot, and ready empanadas bringing the taste of Upstate SC to your doorstep. We cater events, parties, and festivals!"
+          description="Authentic, hot, and ready empanadas bringing the taste of Greenville to your doorstep. We cater events, parties, and festivals!"
           cta={{
             text: "Book Us Today",
             href: "#contact-band-form"
@@ -26,30 +24,29 @@ export default function HomePage() {
           introDelay={1.1}
           items={[
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798483917976-caze5869.jpg",
-              imageAlt: ""
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874954-vq8q4y7c.png",
+              imageAlt: "U Wanna Empanada black and red food truck parked at sunset"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/female-customer-reaching-food-from-vendor_329181-20738.jpg?_wi=1",
-              imageAlt: "woman receiving food from truck window"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874956-cg2yh2fu.png",
+              imageAlt: "Customer ordering at the U Wanna Empanada food truck window"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/friends-cooking-together-barbecue_23-2149071399.jpg?_wi=1",
-              imageAlt: "two men preparing food together"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874957-561tvncr.png",
+              imageAlt: "Side view of the U Wanna Empanada food truck with serving awning open at dusk"
             }
           ]}
           sticker={{
-            imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-courier-yellow-uniform-cape-holding-little-delivery-food-package-light-pink-background_140725-40432.jpg?_wi=1",
-            imageAlt: "man holding a food package"
+            imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874958-ibzeijhs.png",
+            imageAlt: "Close-up of the U Wanna Empanada food truck front grille"
           }}
         />
       </div>
 
       <div id="about-tilted-photo-story" data-webild-section="AboutTiltedPhotoStory" data-webild-section-id="AboutTiltedPhotoStory-1" data-section="about-tilted-photo-story">
         <AboutTiltedPhotoStory
-          label="Our Story"
           title="Hot Golden Empanadas"
-          description="Bringing the most authentic, crispy, and flavourful empanadas to Upstate South Carolina. Our secret recipe is served hot and ready every single time."
+          description="Bringing the most authentic, crispy, and flavourful empanadas to Greenville and across the Upstate. Our secret recipe is served hot and ready every single time."
           facts={[
             "5,000+ Served",
             "100+ Events",
@@ -57,117 +54,38 @@ export default function HomePage() {
           ]}
           items={[
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798483918767-ixw46kda.png",
-              imageAlt: ""
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874957-561tvncr.png",
+              imageAlt: "U Wanna Empanada food truck lit up and open for service at dusk"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/young-man-doing-contactless-payment-fries_329181-20763.jpg",
-              imageAlt: "Young man doing contactless payment for fries"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874956-cg2yh2fu.png",
+              imageAlt: "Customer picking up hot empanadas from the food truck window"
             }
           ]}
           sticker={{
-            imageSrc: "https://img.b2bpic.net/free-photo/top-view-from-afar-chicken-pie-chicken-wings-pie-french-fries-with-ketchup-cutting-board_140725-118581.jpg",
-            imageAlt: "Top view from afar chicken and pie chicken wings pie and french fries with ketchup on the cutting board",
+            imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874958-ibzeijhs.png",
+            imageAlt: "Front grille of the U Wanna Empanada food truck",
             cutout: false
           }}
         />
       </div>
 
-      <div id="product-sticker-shelf" data-webild-section="ProductStickerShelf" data-webild-section-id="ProductStickerShelf-1" data-section="product-sticker-shelf">
-        <ProductStickerShelf
-          buyText="Book Catering"
-          title="Empanada Delights"
-          items={[
-            {
-              name: "Classic Beef",
-              description: "Savory beef with fresh herbs.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798483919133-udhudklv.png",
-              imageAlt: "Classic Beef",
-              href: "#contact-band-form"
-            },
-            {
-              name: "Spicy Chicken",
-              description: "Tender chicken with a kick.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798483918978-htj8bgjw.png",
-              imageAlt: "Spicy Chicken",
-              href: "#contact-band-form"
-            },
-            {
-              name: "Cheese & Corn",
-              description: "Golden crispy perfection.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798483920070-elujwynn.png",
-              imageAlt: "Cheese & Corn",
-              href: "#contact-band-form"
-            },
-            {
-              name: "Veggie Mix",
-              description: "Fresh garden vegetables.",
-              imageSrc: "https://img.b2bpic.net/free-photo/tuna-pie-wooden-tableempanada-gallega-traditional-spanish-foodxa_123827-34067.jpg",
-              imageAlt: "Tuna pie on wooden tableempanada gallega Traditional spanish foodxA",
-              href: "#contact-band-form"
-            },
-            {
-              name: "Black Bean",
-              description: "Protein packed and flavorful.",
-              imageSrc: "https://img.b2bpic.net/free-photo/rustic-meat-pie-baked-with-savory-onions-generated-by-ai_188544-9582.jpg",
-              imageAlt: "Rustic meat pie baked with savory onions generated by AI",
-              href: "#contact-band-form"
-            },
-            {
-              name: "Spinach Cream",
-              description: "Rich and savory goodness.",
-              imageSrc: "https://img.b2bpic.net/free-photo/pumpkin-empanadillas-halloween-thanksgivings-day_123827-33744.jpg",
-              imageAlt: "Pumpkin empanadillas for Halloween or Thanksgivings Day",
-              href: "#contact-band-form"
-            },
-            {
-              name: "Sweet Guava",
-              description: "A perfect dessert finish.",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-delicious-pastry-inside-plate-yellow-table-bake-sweet-tea-fruit-pastry_140725-24491.jpg",
-              imageAlt: "Front view delicious pastry inside plate on the yellow table, bake sweet tea fruit pastry",
-              href: "#contact-band-form"
-            }
-          ]}
+      <div id="contact-band-form" data-webild-section="ContactBandForm" data-webild-section-id="ContactBandForm-1" data-section="contact-band-form">
+        <ContactBandForm
+          submitText="Book Event Now"
+          sentText="Inquiry received!"
+          sendingText="Sending..."
+          errorText="Error, try again"
+          fields={{
+            name: "Your name",
+            email: "Your email address",
+            message: "Event date and location details"
+          }}
+          title="Book our truck for your event"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874954-vq8q4y7c.png"
+          imageAlt="U Wanna Empanada food truck ready to cater your Greenville event"
           topColor="var(--background)"
           edges="both"
-        />
-      </div>
-
-      <div id="menu-gingham-cards" data-webild-section="MenuGinghamCards" data-webild-section-id="MenuGinghamCards-1" data-section="menu-gingham-cards">
-        <MenuGinghamCards
-          itemsLabel="packages"
-          title="Booking Packages"
-          categories={[
-            {
-              title: "Event Packages",
-              items: [
-                {
-                  name: "Basic Event Package",
-                  price: "Get Quote",
-                  tag: "Basic",
-                  description: "On-site food truck service for small parties and gatherings up to 50 guests.",
-                  imageSrc: "https://img.b2bpic.net/free-photo/close-up-hand-holding-paper-bag_23-2149005425.jpg",
-                  imageAlt: "Close up hand holding paper bag"
-                },
-                {
-                  name: "Standard Party Package",
-                  price: "Get Quote",
-                  tag: "Standard",
-                  description: "Custom food truck service for corporate events and gatherings up to 150 guests.",
-                  imageSrc: "https://img.b2bpic.net/free-photo/making-pasta_23-2147985284.jpg",
-                  imageAlt: "Making pasta"
-                },
-                {
-                  name: "Premium Event Package",
-                  price: "Get Quote",
-                  tag: "Premium",
-                  description: "Full service food truck experience with priority booking and complete event coverage.",
-                  imageSrc: "https://img.b2bpic.net/free-photo/happy-people-party_23-2148231994.jpg",
-                  imageAlt: "Happy people at a party"
-                }
-              ]
-            }
-          ]}
         />
       </div>
 
@@ -178,7 +96,7 @@ export default function HomePage() {
           ariaLabel="Customer testimonials"
           items={[
             {
-              quote: "The best empanadas we have ever had at an event in Upstate SC. Crispy, hot, and delicious!",
+              quote: "The best empanadas we have ever had at an event in Greenville. Crispy, hot, and delicious!",
               name: "Tyler Hayes",
               source: "Google"
             },
@@ -198,7 +116,7 @@ export default function HomePage() {
               source: "Google"
             },
             {
-              quote: "Hands down the tastiest food truck in the Upstate area. Consistent quality and top tier service every time.",
+              quote: "Hands down the tastiest food truck in the Greenville area. Consistent quality and top tier service every time.",
               name: "Daniel Price",
               source: "Instagram"
             }
@@ -213,7 +131,7 @@ export default function HomePage() {
           items={[
             {
               question: "Where can we find you?",
-              answer: "Follow our social media pages for our daily route updates in Upstate SC!"
+              answer: "Follow our social media pages for our daily route updates in Greenville!"
             },
             {
               question: "Can I book you for a private event?",
@@ -229,23 +147,6 @@ export default function HomePage() {
             }
           ]}
           topColor="var(--background)"
-          edges="top"
-        />
-      </div>
-
-      <div id="contact-band-form" data-webild-section="ContactBandForm" data-webild-section-id="ContactBandForm-1" data-section="contact-band-form">
-        <ContactBandForm
-          submitText="Book Event Now"
-          sentText="Inquiry received!"
-          sendingText="Sending..."
-          errorText="Error, try again"
-          fields={{
-            name: "Your name",
-            email: "Your email address",
-            message: "Event date and location details"
-          }}
-          title="Book Our Truck"
-          topColor="var(--secondary)"
           edges="both"
         />
       </div>

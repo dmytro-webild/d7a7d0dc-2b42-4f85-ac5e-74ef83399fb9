@@ -11,27 +11,27 @@ export default function Layout() {
           logoSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485176681-yy806j8t.webp"
           navItems={[
             {
-              name: "Empanadas",
-              href: "#product-sticker-shelf"
+              name: "About",
+              href: "#about-tilted-photo-story"
             },
             {
-              name: "Packages",
-              href: "#menu-gingham-cards"
+              name: "Book Us",
+              href: "#contact-band-form"
             },
             {
               name: "Reviews",
               href: "#testimonial-bubble-carousel"
             },
             {
-              name: "Contact",
-              href: "#contact-band-form"
+              name: "FAQ",
+              href: "#faq-pop-rows"
             }
           ]}
           cta={{
             text: "Book Catering",
             href: "#contact-band-form"
           }}
-          note="Authentic, hot, and ready empanadas in Upstate SC"
+          note="Authentic, hot, and ready empanadas in Greenville"
         />
       </header>
       <main className="flex-grow" data-button="sticker" data-card="sticker" data-pattern="dots">
@@ -43,16 +43,16 @@ export default function Layout() {
           logoSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485176681-yy806j8t.webp"
           links={[
             {
-              text: "Menu",
-              href: "#menu"
+              text: "Home",
+              href: "#"
             },
             {
-              text: "Our Story",
+              text: "About",
               href: "#about-tilted-photo-story"
             },
             {
-              text: "Catering",
-              href: "#menu-gingham-cards"
+              text: "Reviews",
+              href: "#testimonial-bubble-carousel"
             },
             {
               text: "Book Us",
@@ -60,23 +60,23 @@ export default function Layout() {
             }
           ]}
           copyright="© 2026 U WANNA EMPANADA. All rights reserved."
-          tagline="Authentic, hot, and ready empanadas serving Upstate South Carolina."
+          tagline="Authentic, hot, and ready empanadas based in Greenville, serving the entire Upstate."
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/female-customer-reaching-food-from-vendor_329181-20738.jpg?_wi=2",
-              imageAlt: "Customer ordering hot empanadas at the food truck"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874954-vq8q4y7c.png",
+              imageAlt: "U Wanna Empanada black and red food truck parked at sunset"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-people-eating-outdoors_23-2149525566.jpg",
-              imageAlt: "Guests enjoying hot empanadas at an outdoor festival"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874956-cg2yh2fu.png",
+              imageAlt: "Customer ordering hot empanadas at the food truck window"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/friends-cooking-together-barbecue_23-2149071399.jpg?_wi=2",
-              imageAlt: "Kitchen team preparing fresh artisan empanadas"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874957-561tvncr.png",
+              imageAlt: "U Wanna Empanada food truck lit up with serving window open at dusk"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-courier-yellow-uniform-cape-holding-little-delivery-food-package-light-pink-background_140725-40432.jpg?_wi=2",
-              imageAlt: "Empanadas packaged and ready for event catering"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1798485874958-ibzeijhs.png",
+              imageAlt: "Close-up of the U Wanna Empanada food truck front grille"
             }
           ]}
         />
