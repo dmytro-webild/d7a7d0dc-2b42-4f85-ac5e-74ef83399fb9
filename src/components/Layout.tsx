@@ -28,7 +28,7 @@ export default function Layout() {
             }
           ]}
           cta={{
-            text: "Book Catering",
+            text: "Book Us Today",
             href: "#contact-band-form"
           }}
           note="Authentic, hot, and ready empanadas in Greenville"
